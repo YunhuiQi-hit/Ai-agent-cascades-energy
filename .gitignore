@@ -4,3 +4,5 @@ __pycache__/
 datasets/
 *.parquet
 *.zip
+model/paper_v43/_cache/
+figures/out/

@@ -1,0 +1,458 @@
+{
+  "stats": {
+    "events": 5987,
+    "events_exact": 4210.0,
+    "events_ambig_agent": 1028,
+    "commit_not_in_pr_commits": 39
+  },
+  "overall": {
+    "n_pr": 1000,
+    "n_repos": 353,
+    "early": {
+      "total_rounds": 1788,
+      "m_bar": 1.788,
+      "ai": 294,
+      "human": 494,
+      "n_in_AI": 0.1644295302013423,
+      "n_in_AI_ci95": [
+        0.13663361552631845,
+        0.19524801475595302
+      ],
+      "n_in_all": 0.4407158836689038,
+      "human_priority": {
+        "ai": 242,
+        "human": 546,
+        "n_in_AI": 0.13534675615212527,
+        "n_in_AI_ci95": [
+          0.10901168719060443,
+          0.16460632047071147
+        ]
+      }
+    },
+    "late": {
+      "total_rounds": 1703,
+      "m_bar": 1.703,
+      "ai": 246,
+      "human": 457,
+      "n_in_AI": 0.1444509688784498,
+      "n_in_AI_ci95": [
+        0.11666622546359413,
+        0.17711232601285648
+      ],
+      "n_in_all": 0.41280093951849683,
+      "human_priority": {
+        "ai": 227,
+        "human": 476,
+        "n_in_AI": 0.13329418672930124,
+        "n_in_AI_ci95": [
+          0.10674139360372528,
+          0.16441393688633538
+        ]
+      }
+    }
+  },
+  "by_agent": {
+    "Claude_Code": {
+      "n_pr": 558,
+      "n_repos": 197,
+      "early": {
+        "total_rounds": 835,
+        "m_bar": 1.496415770609319,
+        "ai": 166,
+        "human": 111,
+        "n_in_AI": 0.19880239520958085,
+        "n_in_AI_ci95": [
+          0.15704621327320714,
+          0.24257724533571526
+        ],
+        "n_in_all": 0.3317365269461078,
+        "human_priority": {
+          "ai": 135,
+          "human": 142,
+          "n_in_AI": 0.16167664670658682,
+          "n_in_AI_ci95": [
+            0.12222212364255804,
+            0.20301148649989087
+          ]
+        }
+      },
+      "late": {
+        "total_rounds": 791,
+        "m_bar": 1.417562724014337,
+        "ai": 147,
+        "human": 86,
+        "n_in_AI": 0.18584070796460178,
+        "n_in_AI_ci95": [
+          0.1422062789314987,
+          0.2309104555617993
+        ],
+        "n_in_all": 0.2945638432364096,
+        "human_priority": {
+          "ai": 138,
+          "human": 95,
+          "n_in_AI": 0.17446270543615677,
+          "n_in_AI_ci95": [
+            0.13191215021642383,
+            0.21640464034785545
+          ]
+        }
+      }
+    },
+    "Copilot": {
+      "n_pr": 297,
+      "n_repos": 137,
+      "early": {
+        "total_rounds": 701,
+        "m_bar": 2.3602693602693603,
+        "ai": 68,
+        "human": 336,
+        "n_in_AI": 0.09700427960057062,
+        "n_in_AI_ci95": [
+          0.06595964243217076,
+          0.13320747263672755
+        ],
+        "n_in_all": 0.5763195435092725,
+        "human_priority": {
+          "ai": 56,
+          "human": 348,
+          "n_in_AI": 0.07988587731811697,
+          "n_in_AI_ci95": [
+            0.05039963961644894,
+            0.1136385918003565
+          ]
+        }
+      },
+      "late": {
+        "total_rounds": 685,
+        "m_bar": 2.3063973063973062,
+        "ai": 46,
+        "human": 342,
+        "n_in_AI": 0.06715328467153285,
+        "n_in_AI_ci95": [
+          0.044472462540502314,
+          0.09105465541700887
+        ],
+        "n_in_all": 0.5664233576642335,
+        "human_priority": {
+          "ai": 42,
+          "human": 346,
+          "n_in_AI": 0.061313868613138686,
+          "n_in_AI_ci95": [
+            0.04012799884886063,
+            0.08554876004140484
+          ]
+        }
+      }
+    },
+    "Cursor": {
+      "n_pr": 29,
+      "n_repos": 21,
+      "early": {
+        "total_rounds": 62,
+        "m_bar": 2.1379310344827585,
+        "ai": 12,
+        "human": 21,
+        "n_in_AI": 0.1935483870967742,
+        "n_in_AI_ci95": [
+          0.09613095238095239,
+          0.2857142857142857
+        ],
+        "n_in_all": 0.532258064516129,
+        "human_priority": {
+          "ai": 9,
+          "human": 24,
+          "n_in_AI": 0.14516129032258066,
+          "n_in_AI_ci95": [
+            0.07692307692307693,
+            0.21739130434782608
+          ]
+        }
+      },
+      "late": {
+        "total_rounds": 58,
+        "m_bar": 2.0,
+        "ai": 14,
+        "human": 15,
+        "n_in_AI": 0.2413793103448276,
+        "n_in_AI_ci95": [
+          0.12118181818181818,
+          0.35593800789412583
+        ],
+        "n_in_all": 0.5,
+        "human_priority": {
+          "ai": 12,
+          "human": 17,
+          "n_in_AI": 0.20689655172413793,
+          "n_in_AI_ci95": [
+            0.1147423887587822,
+            0.30137529897803866
+          ]
+        }
+      }
+    },
+    "Devin": {
+      "n_pr": 34,
+      "n_repos": 12,
+      "early": {
+        "total_rounds": 51,
+        "m_bar": 1.5,
+        "ai": 5,
+        "human": 12,
+        "n_in_AI": 0.09803921568627451,
+        "n_in_AI_ci95": [
+          0.04875145180023229,
+          0.25032894736842076
+        ],
+        "n_in_all": 0.33333333333333337,
+        "human_priority": {
+          "ai": 5,
+          "human": 12,
+          "n_in_AI": 0.09803921568627451,
+          "n_in_AI_ci95": [
+            0.04875145180023229,
+            0.25032894736842076
+          ]
+        }
+      },
+      "late": {
+        "total_rounds": 37,
+        "m_bar": 1.088235294117647,
+        "ai": 1,
+        "human": 2,
+        "n_in_AI": 0.02702702702702703,
+        "n_in_AI_ci95": [
+          0.0,
+          0.14285714285714285
+        ],
+        "n_in_all": 0.08108108108108103,
+        "human_priority": {
+          "ai": 1,
+          "human": 2,
+          "n_in_AI": 0.02702702702702703,
+          "n_in_AI_ci95": [
+            0.0,
+            0.14285714285714285
+          ]
+        }
+      }
+    },
+    "Google_Jules": {
+      "n_pr": 4,
+      "n_repos": 2,
+      "early": {
+        "total_rounds": 4,
+        "m_bar": 1.0,
+        "ai": 0,
+        "human": 0,
+        "n_in_AI": 0.0,
+        "n_in_AI_ci95": [
+          0.0,
+          0.0
+        ],
+        "n_in_all": 0.0,
+        "human_priority": {
+          "ai": 0,
+          "human": 0,
+          "n_in_AI": 0.0,
+          "n_in_AI_ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "late": {
+        "total_rounds": 4,
+        "m_bar": 1.0,
+        "ai": 0,
+        "human": 0,
+        "n_in_AI": 0.0,
+        "n_in_AI_ci95": [
+          0.0,
+          0.0
+        ],
+        "n_in_all": 0.0,
+        "human_priority": {
+          "ai": 0,
+          "human": 0,
+          "n_in_AI": 0.0,
+          "n_in_AI_ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "OpenAI_Codex": {
+      "n_pr": 78,
+      "n_repos": 36,
+      "early": {
+        "total_rounds": 135,
+        "m_bar": 1.7307692307692308,
+        "ai": 43,
+        "human": 14,
+        "n_in_AI": 0.31851851851851853,
+        "n_in_AI_ci95": [
+          0.1578689370485036,
+          0.5221855505585377
+        ],
+        "n_in_all": 0.4222222222222223,
+        "human_priority": {
+          "ai": 37,
+          "human": 20,
+          "n_in_AI": 0.2740740740740741,
+          "n_in_AI_ci95": [
+            0.1090706427330631,
+            0.47486063505216763
+          ]
+        }
+      },
+      "late": {
+        "total_rounds": 128,
+        "m_bar": 1.641025641025641,
+        "ai": 38,
+        "human": 12,
+        "n_in_AI": 0.296875,
+        "n_in_AI_ci95": [
+          0.12363469156762875,
+          0.518932958932959
+        ],
+        "n_in_all": 0.390625,
+        "human_priority": {
+          "ai": 34,
+          "human": 16,
+          "n_in_AI": 0.265625,
+          "n_in_AI_ci95": [
+            0.09521008403361345,
+            0.48155381944444436
+          ]
+        }
+      }
+    }
+  },
+  "ai_trigger_accounts": {
+    "early": [
+      [
+        "coderabbitai[bot]",
+        84
+      ],
+      [
+        "github-actions[bot]",
+        45
+      ],
+      [
+        "copilot-pull-request-reviewer[bot]",
+        24
+      ],
+      [
+        "greptile-apps[bot]",
+        12
+      ],
+      [
+        "chatgpt-codex-connector[bot]",
+        11
+      ],
+      [
+        "cloudflare-workers-and-pages[bot]",
+        8
+      ],
+      [
+        "changeset-bot[bot]",
+        8
+      ],
+      [
+        "claude[bot]",
+        8
+      ],
+      [
+        "vercel[bot]",
+        7
+      ],
+      [
+        "pullfrog[bot]",
+        7
+      ],
+      [
+        "gemini-code-assist[bot]",
+        6
+      ],
+      [
+        "propel-code-bot[bot]",
+        6
+      ],
+      [
+        "cursor[bot]",
+        6
+      ],
+      [
+        "codecov[bot]",
+        4
+      ],
+      [
+        "github-advanced-security[bot]",
+        4
+      ]
+    ],
+    "late": [
+      [
+        "coderabbitai[bot]",
+        64
+      ],
+      [
+        "github-actions[bot]",
+        40
+      ],
+      [
+        "copilot-pull-request-reviewer[bot]",
+        19
+      ],
+      [
+        "cloudflare-workers-and-pages[bot]",
+        9
+      ],
+      [
+        "greptile-apps[bot]",
+        8
+      ],
+      [
+        "changeset-bot[bot]",
+        8
+      ],
+      [
+        "claude[bot]",
+        8
+      ],
+      [
+        "vercel[bot]",
+        7
+      ],
+      [
+        "propel-code-bot[bot]",
+        7
+      ],
+      [
+        "gemini-code-assist[bot]",
+        6
+      ],
+      [
+        "pullfrog[bot]",
+        6
+      ],
+      [
+        "codecov[bot]",
+        5
+      ],
+      [
+        "cursor[bot]",
+        5
+      ],
+      [
+        "clickhouse-gh[bot]",
+        4
+      ],
+      [
+        "dotnet-policy-service[bot]",
+        4
+      ]
+    ]
+  }
+}

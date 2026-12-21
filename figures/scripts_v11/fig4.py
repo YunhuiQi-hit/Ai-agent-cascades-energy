@@ -1,3 +1,6 @@
+import sys as _sys, pathlib as _pl
+_sys.path.insert(0, str(next(p for p in _pl.Path(__file__).resolve().parents if (p / "CITATION.cff").exists())))
+from paths import ROOT, LOCAL, FIGOUT, d  # noqa: E402
 from common import *
 A=pd.read_csv(M+"A_unconstrained_vs_budget.csv",dtype={"base":str}); g=pd.read_csv(M+"A2_gamma_unconstrained.csv",dtype={"base":str}); L=pd.read_csv(M10+"E_lhs_v10.csv")
 fig=plt.figure(figsize=(180*MM,62*MM))
@@ -11,7 +14,7 @@ for j,(bk,bl) in enumerate(bases):
         ax.plot([x,x],[q["low"],q["high"]],color=SC[s],lw=1.0,alpha=0.6)
         ax.plot(x,q["base"],["o","s","^"][j],ms=3.8,color=SC[s],mec="white",mew=0.5)
 ax.axhline(1,color=INK,lw=0.8,ls=(0,(3,2)))
-lev=pd.read_csv("/home/user/work/v9/macro/K9_iea_rules.csv")
+lev=pd.read_csv(str(ROOT/"macro/v9/K9_iea_rules.csv"))
 for i,s in enumerate(["S1","S2","S3","S4"]):
     q=lev[(lev.scenario==s)&(lev.rule=="L_level155")&(lev.E2024==88.0)&(lev.year==2030)].ratio_IEA.iloc[0]
     ax.plot(i+0.36,q,"v",ms=3.8,color="white",mec=SC[s],mew=0.9)

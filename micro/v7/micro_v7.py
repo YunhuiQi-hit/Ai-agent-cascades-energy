@@ -5,9 +5,12 @@
     on agent product and parent quarter, with repository fixed effects and repository-clustered SEs; plus the share of
     variation in event-level children that lies between repositories.
 """
+import sys as _sys, pathlib as _pl
+_sys.path.insert(0, str(next(p for p in _pl.Path(__file__).resolve().parents if (p / "CITATION.cff").exists())))
+from paths import ROOT, LOCAL, FIGOUT, d  # noqa: E402
 import json, numpy as np, pandas as pd, n_agent_pipeline as NP
 import statsmodels.api as sm
-prs = NP.load_prs("/mnt/user-data/uploads/pilot_out/stratified/prs.csv")
+prs = NP.load_prs(str(LOCAL/"pilot_out/stratified/prs.csv"))
 pairs = NP.load_pairs("pairs_grok.csv"); adj = pd.read_csv("adj_new_S0879no.csv")
 res, merged, ev, edges, u = NP.estimate(prs, pairs, adj, "strict", "zero", "split")
 assert abs(res["naive_n"] - 0.02507) < 2e-4

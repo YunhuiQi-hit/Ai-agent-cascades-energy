@@ -1,6 +1,6 @@
 {
   "title": "Agent cascades and AI electricity demand: code and derived data",
-  "creators": [{"name": "Qiyunhui"}],
+  "creators": [{"name": "Qi, Yunhui"}],
   "description": "Code and derived data for the article 'Weak cross-task cascades among coding agents and their implications for AI electricity demand': branching-ratio estimators, pull-request pair labels, the multi-regional input-output energy model (V4.3) and all analysis scripts and outputs.",
   "license": "MIT",
   "upload_type": "software",

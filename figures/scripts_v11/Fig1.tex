@@ -47,7 +47,7 @@
 \node[bx,draw=blue,line width=0.9pt,minimum width=34mm,minimum height=5.5mm,text width=33mm] (k) at (71,43) {Efficiency saving $\kappa$};
 \node[bx,draw=orange,line width=0.9pt,minimum width=34mm,minimum height=5.5mm,text width=33mm] (r) at (71,37) {Price rebound};
 \node[bx,draw=green,line width=0.9pt,minimum width=34mm,minimum height=5.5mm,text width=33mm] (s) at (71,31) {Physical spillovers (S4)};
-\node[bx,draw=blue,fill=hi,line width=0.9pt,minimum width=32mm,minimum height=20mm,text width=30mm] (de) at (160,37) {Economy-wide\\delivered-energy\\change $\Delta$\textit{E}};
+\node[bx,draw=blue,fill=hi,line width=0.9pt,minimum width=32mm,minimum height=20mm,text width=30mm] (de) at (160,37) {Economy-wide\\power-excluded\\energy change $\Delta$\textit{E}};
 \foreach \n in {k,r,s} {\draw[ar] (ad.east |- \n.west) -- (\n.west); \draw[ar] (\n.east) -- (de.west |- \n.east);}
 \draw[ar] (eai.south) -- (de.north);
 % findings

@@ -1,3 +1,6 @@
+import sys as _sys, pathlib as _pl
+_sys.path.insert(0, str(next(p for p in _pl.Path(__file__).resolve().parents if (p / "CITATION.cff").exists())))
+from paths import ROOT, LOCAL, FIGOUT, d  # noqa: E402
 from common import *
 fig=plt.figure(figsize=(180*MM,150*MM))
 # a funnel
@@ -73,10 +76,10 @@ for st,t in zip(starts,["Agent","Parent quarter","Repository size","Task type","
     ax.text(0.099,len(rows)-1-st+0.42,t,ha="right",va="center",fontsize=5.0,color=MUTED,style="italic")
 ax.axvline(0.0222,color=B,lw=0.6,ls=(0,(2,2))); ax.set_xlim(0,0.10); ax.set_xticks([0,0.05,0.10])
 ax.set_xlabel("n$_{agent}$, 30-day window"); grid(ax,"x")
-ax.text(1.02,1.01,"Agent PRs in brackets; dashed: all PRs",transform=ax.transAxes,ha="right",fontsize=5.4,color=MUTED)
+ax.text(1.02,1.01,"Parent events in brackets; dashed: all events",transform=ax.transAxes,ha="right",fontsize=5.4,color=MUTED)
 # e within-task
 ax=fig.add_axes([0.885,0.07,0.095,0.52]); tag(ax,"e",-1.1)
-f=json.load(open("/mnt/user-data/uploads/人工智能热能排放/fine_n_count/results_v2.json")); o=f["overall"]; ba=f["by_agent"]
+f=json.load(open(str(ROOT/"data/derived/results_v2.json"))); o=f["overall"]; ba=f["by_agent"]
 rows=[("Machine first",o["early"]["n_in_AI"],o["early"]["n_in_AI_ci95"],B),("Machine first, late order",o["late"]["n_in_AI"],o["late"]["n_in_AI_ci95"],B),
       ("Human first",o["early"]["human_priority"]["n_in_AI"],o["early"]["human_priority"]["n_in_AI_ci95"],B)]
 for k in ["Claude_Code","Copilot","Cursor","Devin","OpenAI_Codex"]:

@@ -2,7 +2,7 @@
 import sys, pickle, copy, contextlib, hashlib
 from pathlib import Path
 import numpy as np, pandas as pd
-PIPE = Path(__file__).resolve().parents[1] / "pipeline"
+PIPE = Path(__file__).resolve().parents[2] / "model"   # frozen V4.3 model code
 sys.path.insert(0, str(PIPE))
 import build_params as B
 from v43_model import run, validate, growth_decomposition

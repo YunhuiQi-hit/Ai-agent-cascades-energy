@@ -1,10 +1,13 @@
 """v9 heterogeneity: leave-out-top-10 repos, grouped amplification, second-generation chain trace."""
+import sys as _sys, pathlib as _pl
+_sys.path.insert(0, str(next(p for p in _pl.Path(__file__).resolve().parents if (p / "CITATION.cff").exists())))
+from paths import ROOT, LOCAL, FIGOUT, d  # noqa: E402
 import json, numpy as np, pandas as pd, n_agent_pipeline as NP
-prs = NP.load_prs("/mnt/user-data/uploads/pilot_out/stratified/prs.csv")
+prs = NP.load_prs(str(LOCAL/"pilot_out/stratified/prs.csv"))
 pairs = NP.load_pairs("pairs_grok.csv"); adj = pd.read_csv("adj_new_S0879no.csv")
 res, merged, ev, edges, u = NP.estimate(prs, pairs, adj, "strict", "zero", "split")
 ev = ev.assign(u=u); closed = ev.u > 0
-P = pd.read_csv("/mnt/user-data/uploads/pilot_out/stratified/prs.csv")
+P = pd.read_csv(str(LOCAL/"pilot_out/stratified/prs.csv"))
 P["event"] = P.repo + "#" + P.pr.astype(str)
 ev["agent"] = ev.event.map(P.set_index("event").agent)
 print("agent missing", ev.agent.isna().sum(), ev.agent.value_counts().to_dict())

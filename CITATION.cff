@@ -2,7 +2,8 @@ cff-version: 1.2.0
 message: "If you use this code or data, please cite it as below."
 title: "Agent cascades and AI electricity demand: code and derived data"
 authors:
-  - name: "Qiyunhui"
+  - family-names: "Qi"
+    given-names: "Yunhui"
 version: "1.0.0"
 date-released: 2026-12-21
 license: MIT

@@ -1,6 +1,9 @@
 """v10 LHS: same design, seed and draws as v5 E_lhs, rerun with sector accounts so the 2035 effect is available on the
 delivered boundary (power sector excluded) and on the wider boundary (all energy-supply sectors excluded); plus, for draws
 with the 88 TWh base, 2030 demand under the level rule (2025 fixed at 155 TWh)."""
+import sys as _sys, pathlib as _pl
+_sys.path.insert(0, str(next(p for p in _pl.Path(__file__).resolve().parents if (p / "CITATION.cff").exists())))
+from paths import ROOT, LOCAL, FIGOUT, d  # noqa: E402
 import numpy as np, pandas as pd, time, core as C, build_params as BP, patched as PT
 C.run = PT.run_x
 N, SEED = 3000, 20261216
@@ -52,5 +55,5 @@ for i in range(N):
     rows.append(r)
 df = pd.DataFrame(rows); df.to_csv("E_lhs_v10.csv", index=False)
 print("seconds", round(time.time() - t0, 1), "ok", df.ok.sum(), "/", N)
-old = pd.read_csv("/home/user/work/v5/macro/E_lhs.csv")
+old = pd.read_csv(str(ROOT/"macro/v5/E_lhs.csv"))
 print("check vs v5 mixed 2035 max abs diff", float((old.u_dE_2035 - df.dE_mixed_2035).abs().max()))

@@ -1,7 +1,10 @@
+import sys as _sys, pathlib as _pl
+_sys.path.insert(0, str(next(p for p in _pl.Path(__file__).resolve().parents if (p / "CITATION.cff").exists())))
+from paths import ROOT, LOCAL, FIGOUT, d  # noqa: E402
 import sys, json, numpy as np, pandas as pd
-sys.path.insert(0, "/home/user/work/v7/micro"); import n_agent_pipeline as NP
+sys.path.insert(0, d("micro","v7")); import n_agent_pipeline as NP
 import statsmodels.api as sm
-prs = NP.load_prs("/mnt/user-data/uploads/pilot_out/stratified/prs.csv")
+prs = NP.load_prs(str(LOCAL/"pilot_out/stratified/prs.csv"))
 pairs = NP.load_pairs("pairs_grok.csv"); adj = pd.read_csv("adj_new_S0879no.csv")
 res, merged, ev, edges, u = NP.estimate(prs, pairs, adj, "strict", "zero", "split")
 ev = ev.assign(u=u); closed = ev["u"] > 0
@@ -44,4 +47,4 @@ for b in range(300):
     bs.append({k: p.get(k, np.nan) for k in ["agent_Devin", "agent_Copilot", "agent_OpenAI_Codex", "quarter_2025Q4", "quarter_2026Q1"]})
 B = pd.DataFrame(bs); q = np.exp(B.quantile([0.025, 0.5, 0.975]))
 print(len(B)); print(q.round(2)); print("Devin draws with Devin absent:", B.agent_Devin.isna().mean())
-q.to_csv("/home/user/work/v8/micro/m8_fe_bootstrap.csv"); sup.to_csv("/home/user/work/v8/micro/m8_agent_support.csv")
+q.to_csv(str(ROOT/"micro/v8/m8_fe_bootstrap.csv")); sup.to_csv(str(ROOT/"micro/v8/m8_agent_support.csv"))

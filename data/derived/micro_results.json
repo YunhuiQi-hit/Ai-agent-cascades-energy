@@ -1,0 +1,8 @@
+{
+  "n_agent_point": 0.0251,
+  "n_agent_low": 0.0177,
+  "n_agent_high": 0.0326,
+  "beta": 80.2,
+  "status": "identified",
+  "source": "kernel-free ratio, final labels 2026-12-16, size-stratified repository bootstrap (micro/estimator/n_agent_pipeline.py)"
+}

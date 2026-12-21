@@ -1,5 +1,8 @@
+import sys as _sys, pathlib as _pl
+_sys.path.insert(0, str(next(p for p in _pl.Path(__file__).resolve().parents if (p / "CITATION.cff").exists())))
+from paths import ROOT, LOCAL, FIGOUT, d  # noqa: E402
 from common import *
-M9="/home/user/work/v9/macro/"
+M9=d("macro","v9")
 sm=pd.read_csv(M9+"K9_series.csv"); kg=pd.read_csv(M9+"K9_kstar_grid_deliv.csv")
 sm["dE_enduse"]=sm.dE_nonAI-sm.dE_power_conv
 fig=plt.figure(figsize=(180*MM,64*MM))

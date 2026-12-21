@@ -1,3 +1,6 @@
+import sys as _sys, pathlib as _pl
+_sys.path.insert(0, str(next(p for p in _pl.Path(__file__).resolve().parents if (p / "CITATION.cff").exists())))
+from paths import ROOT, LOCAL, FIGOUT, d  # noqa: E402
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
@@ -12,15 +15,16 @@ plt.rcParams.update({
 SC={"S0":"#8a8a8a","S1":"#257de0","S2":"#f47230","S3":"#00b894","S4":"#f2a600"}
 NAME={"S0":"S0 reference","S1":"S1 efficient substitution","S2":"S2 demand-induced","S3":"S3 agentic expansion","S4":"S4 compound"}
 INK="#222222"; MUTED="#6b6b6b"; GRID="#e6e6e6"
-M="/home/user/work/v5/macro/"; MI="/mnt/user-data/uploads/人工智能热能排放/v5_micro/out/"
-OUT="/mnt/project-files/manuscript/figures_v10/"; M6="/home/user/work/v6/macro/"; M7="/home/user/work/v7/macro/"; MI7="/home/user/work/v7/micro/"; M10="/home/user/work/v10/macro/"
+M=d("macro","v5"); MI=d("data","derived")
+OUT=str(FIGOUT)+"/"; M6=d("macro","v6"); M7=d("macro","v7"); MI7=d("micro","v7"); M10=d("macro","v10"); M11=d("macro","v11")
 MM=1/25.4
 def tag(ax,s,x=-0.18,y=1.04):
     ax.text(x,y,s,transform=ax.transAxes,fontsize=8,fontweight="bold",va="bottom",ha="left")
 def grid(ax,axis="y"):
     ax.grid(axis=axis,color=GRID,lw=0.5); ax.set_axisbelow(True)
 def save(fig,name):
-    fig.savefig(OUT+name+".pdf"); fig.savefig(OUT+name+".png",dpi=300); fig.savefig("/tmp/claude-0/-home-user/d05127be-a2bc-5067-912f-023718dfba19/scratchpad/figs/"+name+".png",dpi=150)
+    FIGOUT.mkdir(parents=True, exist_ok=True)
+    fig.savefig(OUT+name+".pdf"); fig.savefig(OUT+name+".png",dpi=300)
 IEA30=465.0
 def S(base="103",mode="unconstrained"):
     d=pd.read_csv(M+"I_series.csv",dtype={"base":str}); return d[(d.base==base)&(d["mode"]==mode)]

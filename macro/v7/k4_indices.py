@@ -1,7 +1,10 @@
 """K4 (v7). Robustness of first-order indices from the 3,000-draw LHS (v5/macro/E_lhs.csv):
 bins 10/20/40, bootstrap 95% CI (B=500), and a random dummy parameter that marks the estimator's noise floor."""
+import sys as _sys, pathlib as _pl
+_sys.path.insert(0, str(next(p for p in _pl.Path(__file__).resolve().parents if (p / "CITATION.cff").exists())))
+from paths import ROOT, LOCAL, FIGOUT, d  # noqa: E402
 import numpy as np, pandas as pd
-df = pd.read_csv("/home/user/work/v5/macro/E_lhs.csv"); df = df[df.ok == True].reset_index(drop=True)
+df = pd.read_csv(str(ROOT/"macro/v5/E_lhs.csv")); df = df[df.ok == True].reset_index(drop=True)
 P = ["kappa","s_phi","lam","eta","gamma","I_sat","c_agent","n_agent","n_assist","n_auto","agent2035","omega2035","E2024"]
 rng = np.random.default_rng(20261221); df["dummy"] = rng.random(len(df)); P2 = P + ["dummy"]
 def eta2(x, y, bins):
