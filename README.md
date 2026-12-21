@@ -36,4 +36,4 @@ Code: MIT. Derived data: CC BY 4.0. Third-party data remain under their own lice
 
 ## Citation
 
-See `CITATION.cff`. A Zenodo DOI will be added with the first release.
+See `CITATION.cff`. Zenodo archive: https://doi.org/10.5281/zenodo.25479373

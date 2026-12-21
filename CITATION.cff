@@ -6,4 +6,5 @@ authors:
 version: "1.0.0"
 date-released: 2026-12-21
 license: MIT
-repository-code: "https://github.com/YunhuiQi-hit/ai-agent-cascades-energy"
+repository-code: "https://github.com/YunhuiQi-hit/Ai-agent-cascades-energy"
+doi: "10.5281/zenodo.25479373"
