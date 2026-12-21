@@ -1,0 +1,27 @@
+{
+ "chain_length_links_from_roots": {
+  "1": 445,
+  "2": 2
+ },
+ "links_whose_parent_is_a_child": 2,
+ "links_total": 465,
+ "n_first_generation_kernel_free_approx": 0.02506594696627157,
+ "n_second_generation_HT": 0.02888486450577397,
+ "n2_ci95": [
+  0.0,
+  0.1062753559489431
+ ],
+ "n2_over_n1": 1.1523548080844936,
+ "P_bootstrap_n2_gt_n1": 0.5365,
+ "M2_repos_in_conditional_likelihood": 74,
+ "M2_events": 25769,
+ "between_repo_share_of_variance": 0.008955213815830275,
+ "repo_n_quantiles": {
+  "0.5": 0.0,
+  "0.75": 0.0,
+  "0.9": 0.03813963088323122,
+  "0.99": 0.35554818802521015
+ },
+ "share_repos_with_zero_links": 0.8715277777777778,
+ "top10_repos_share_of_W": 0.5025163009486602
+}

@@ -1,0 +1,277 @@
+{
+  "main_unknown0": {
+    "W_ev": 1768.664171285358,
+    "W_miss": 1337.0,
+    "recall": 0.5695,
+    "n_add": 0.0196,
+    "n_add_ci95_jeffreys": [
+      0.0125,
+      0.0739
+    ],
+    "n_corrected": 0.0456,
+    "n_corrected_ci95_approx": [
+      0.0133,
+      0.078
+    ],
+    "leave_one_stratum_out": {
+      "R1|H": 0.0439,
+      "R1|L": 0.0413,
+      "R2|H": 0.043,
+      "R2|L": 0.0347,
+      "R3|H": 0.0456,
+      "R4|H": 0.0456
+    },
+    "strata_used": [
+      "R1|H",
+      "R1|L",
+      "R2|H",
+      "R2|L",
+      "R3|H",
+      "R4|H"
+    ],
+    "frame_not_covered": 3633880,
+    "strata": [
+      {
+        "stratum": "R1|H",
+        "N_h": 3480,
+        "n_h": 150,
+        "positives": 5.0,
+        "p_hat": 0.03333,
+        "W_miss": 116.0,
+        "upper95_if_zero": NaN
+      },
+      {
+        "stratum": "R1|L",
+        "N_h": 66108,
+        "n_h": 450,
+        "positives": 2.0,
+        "p_hat": 0.00444,
+        "W_miss": 293.81333,
+        "upper95_if_zero": NaN
+      },
+      {
+        "stratum": "R2|H",
+        "N_h": 13713,
+        "n_h": 150,
+        "positives": 2.0,
+        "p_hat": 0.01333,
+        "W_miss": 182.84,
+        "upper95_if_zero": NaN
+      },
+      {
+        "stratum": "R2|L",
+        "N_h": 260533,
+        "n_h": 350,
+        "positives": 1.0,
+        "p_hat": 0.00286,
+        "W_miss": 744.38,
+        "upper95_if_zero": NaN
+      },
+      {
+        "stratum": "R3|H",
+        "N_h": 44925,
+        "n_h": 200,
+        "positives": 0.0,
+        "p_hat": 0.0,
+        "W_miss": 0.0,
+        "upper95_if_zero": 673.875
+      },
+      {
+        "stratum": "R4|H",
+        "N_h": 146333,
+        "n_h": 200,
+        "positives": 0.0,
+        "p_hat": 0.0,
+        "W_miss": 0.0,
+        "upper95_if_zero": 2194.995
+      }
+    ]
+  },
+  "sens_unknown1": {
+    "W_ev": 1768.664171285358,
+    "W_miss": 5692.6,
+    "recall": 0.237,
+    "n_add": 0.0837,
+    "n_add_ci95_jeffreys": [
+      0.0535,
+      0.1595
+    ],
+    "n_corrected": 0.1097,
+    "n_corrected_ci95_approx": [
+      0.0549,
+      0.1644
+    ],
+    "leave_one_stratum_out": {
+      "R1|H": 0.1073,
+      "R1|L": 0.0902,
+      "R2|H": 0.1056,
+      "R2|L": 0.0659,
+      "R3|H": 0.1064,
+      "R4|H": 0.0989
+    },
+    "strata_used": [
+      "R1|H",
+      "R1|L",
+      "R2|H",
+      "R2|L",
+      "R3|H",
+      "R4|H"
+    ],
+    "frame_not_covered": 3633880,
+    "strata": [
+      {
+        "stratum": "R1|H",
+        "N_h": 3480,
+        "n_h": 150,
+        "positives": 7.0,
+        "p_hat": 0.04667,
+        "W_miss": 162.4,
+        "upper95_if_zero": null
+      },
+      {
+        "stratum": "R1|L",
+        "N_h": 66108,
+        "n_h": 450,
+        "positives": 9.0,
+        "p_hat": 0.02,
+        "W_miss": 1322.16,
+        "upper95_if_zero": null
+      },
+      {
+        "stratum": "R2|H",
+        "N_h": 13713,
+        "n_h": 150,
+        "positives": 3.0,
+        "p_hat": 0.02,
+        "W_miss": 274.26,
+        "upper95_if_zero": null
+      },
+      {
+        "stratum": "R2|L",
+        "N_h": 260533,
+        "n_h": 350,
+        "positives": 4.0,
+        "p_hat": 0.01143,
+        "W_miss": 2977.52,
+        "upper95_if_zero": null
+      },
+      {
+        "stratum": "R3|H",
+        "N_h": 44925,
+        "n_h": 200,
+        "positives": 1.0,
+        "p_hat": 0.005,
+        "W_miss": 224.625,
+        "upper95_if_zero": null
+      },
+      {
+        "stratum": "R4|H",
+        "N_h": 146333,
+        "n_h": 200,
+        "positives": 1.0,
+        "p_hat": 0.005,
+        "W_miss": 731.665,
+        "upper95_if_zero": null
+      }
+    ]
+  },
+  "sens_all_sampled": {
+    "W_ev": 1768.664171285358,
+    "W_miss": 7027.4,
+    "recall": 0.2011,
+    "n_add": 0.1033,
+    "n_add_ci95_jeffreys": [
+      0.0347,
+      0.4226
+    ],
+    "n_corrected": 0.1293,
+    "n_corrected_ci95_approx": [
+      -0.0724,
+      0.3309
+    ],
+    "leave_one_stratum_out": {
+      "R1|H": 0.1276,
+      "R1|L": 0.125,
+      "R2|H": 0.1266,
+      "R2|L": 0.1183,
+      "R3|H": 0.1293,
+      "R3|L": 0.0456,
+      "R4|H": 0.1293
+    },
+    "strata_used": [
+      "R1|H",
+      "R1|L",
+      "R2|H",
+      "R2|L",
+      "R3|H",
+      "R3|L",
+      "R4|H"
+    ],
+    "frame_not_covered": 2780322,
+    "strata": [
+      {
+        "stratum": "R1|H",
+        "N_h": 3480,
+        "n_h": 150,
+        "positives": 5.0,
+        "p_hat": 0.03333,
+        "W_miss": 116.0,
+        "upper95_if_zero": NaN
+      },
+      {
+        "stratum": "R1|L",
+        "N_h": 66108,
+        "n_h": 450,
+        "positives": 2.0,
+        "p_hat": 0.00444,
+        "W_miss": 293.81333,
+        "upper95_if_zero": NaN
+      },
+      {
+        "stratum": "R2|H",
+        "N_h": 13713,
+        "n_h": 150,
+        "positives": 2.0,
+        "p_hat": 0.01333,
+        "W_miss": 182.84,
+        "upper95_if_zero": NaN
+      },
+      {
+        "stratum": "R2|L",
+        "N_h": 260533,
+        "n_h": 350,
+        "positives": 1.0,
+        "p_hat": 0.00286,
+        "W_miss": 744.38,
+        "upper95_if_zero": NaN
+      },
+      {
+        "stratum": "R3|H",
+        "N_h": 44925,
+        "n_h": 200,
+        "positives": 0.0,
+        "p_hat": 0.0,
+        "W_miss": 0.0,
+        "upper95_if_zero": 673.875
+      },
+      {
+        "stratum": "R3|L",
+        "N_h": 853558,
+        "n_h": 150,
+        "positives": 1.0,
+        "p_hat": 0.00667,
+        "W_miss": 5690.38667,
+        "upper95_if_zero": NaN
+      },
+      {
+        "stratum": "R4|H",
+        "N_h": 146333,
+        "n_h": 200,
+        "positives": 0.0,
+        "p_hat": 0.0,
+        "W_miss": 0.0,
+        "upper95_if_zero": 2194.995
+      }
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+ "n_main": 0.02506594696627157,
+ "n_prs": 80358,
+ "n_events": 80230,
+ "n_events_closed": 72947,
+ "W": 1768.664171285358,
+ "events_with_more_than_one_pr": 121,
+ "prs_in_multi_pr_events": 249,
+ "same_goal_HT_extra": 2437.8573674023237,
+ "n_no_merging": 0.02502197438112318,
+ "n_events_no_merging_closed": 73071,
+ "prs_by_agent": {
+  "Claude_Code": 44463,
+  "Copilot": 24350,
+  "OpenAI_Codex": 6608,
+  "Devin": 2605,
+  "Cursor": 2164,
+  "Google_Jules": 168
+ },
+ "prs_by_quarter": {
+  "2024Q4": 25,
+  "2025Q1": 382,
+  "2025Q2": 3773,
+  "2025Q3": 10814,
+  "2025Q4": 17413,
+  "2026Q1": 47951
+ },
+ "prs_missing_closed_at": 7287
+}

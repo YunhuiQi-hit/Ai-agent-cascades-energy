@@ -1,0 +1,128 @@
+{
+  "main": {
+    "n": 0.004315910315965115,
+    "beta_day": 7.343078468169797,
+    "naive_n": 0.004315058153516075,
+    "W": 329.16,
+    "sum_G": 76266.6450186405,
+    "n_closed": 76281.70659340659,
+    "beta_at_grid_edge": false,
+    "same_goal_merges_HT_extra": 17861.293406593413,
+    "n_events": 94143,
+    "n_prs": 94222,
+    "n_edges": 2,
+    "n_multiparent_children": 0,
+    "unknown_rate_by_stratum": {
+      "control": 0.0,
+      "显式回指": 0.0,
+      "输出粘贴": 0.01388888888888889
+    },
+    "warnings": [],
+    "bootstrap": {
+      "B": 1000,
+      "seed": 20261123,
+      "n_ci95": [
+        0.0,
+        0.010610912427050652
+      ],
+      "n_se": 0.0029540569671976827,
+      "beta_day_ci95": [
+        3.931365555543811,
+        55.3133608467138
+      ],
+      "share_beta_nan": 0.14
+    },
+    "one_over_beta_days": 0.13618266566736578,
+    "beta_per_year": 2680.223640881976
+  },
+  "sensitivity": {
+    "unknown=zero|multiparent=split": {
+      "n": 0.00432,
+      "naive_n": 0.00432,
+      "beta_day": 7.343078468169797,
+      "W": 329.16
+    },
+    "unknown=zero|multiparent=full": {
+      "n": 0.00432,
+      "naive_n": 0.00432,
+      "beta_day": 7.343078468169797,
+      "W": 329.16
+    },
+    "unknown=rate|multiparent=split": {
+      "n": 0.0045,
+      "naive_n": 0.00449,
+      "beta_day": 3.7791322096740383,
+      "W": 342.875
+    },
+    "unknown=rate|multiparent=full": {
+      "n": 0.0045,
+      "naive_n": 0.00449,
+      "beta_day": 3.7791322096740383,
+      "W": 342.875
+    },
+    "unknown=one|multiparent=split": {
+      "n": 0.01775,
+      "naive_n": 0.01768,
+      "beta_day": 0.37804001928750286,
+      "W": 1348.5850549450547
+    },
+    "unknown=one|multiparent=full": {
+      "n": 0.01818,
+      "naive_n": 0.0181,
+      "beta_day": 0.3476919354892983,
+      "W": 1380.5301098901093
+    },
+    "include_control": {
+      "n": 0.00432,
+      "beta_day": 7.343078468169797,
+      "W": 329.16
+    }
+  },
+  "agreement": {
+    "n_pairs": 291,
+    "fleiss_kappa_4class": 0.6592,
+    "fleiss_kappa_positive_vs_rest": 0.3401,
+    "unanimous_share": 0.7663,
+    "pairwise_cohen_kappa": {
+      "codex-claude": 0.6892,
+      "codex-gemini": 0.592,
+      "claude-gemini": 0.6994
+    },
+    "vs_final": {
+      "codex": {
+        "accuracy": 0.8591,
+        "kappa": 0.7124,
+        "positive_recall": "1/2",
+        "positive_precision": "1/6"
+      },
+      "claude": {
+        "accuracy": 0.9072,
+        "kappa": 0.8072,
+        "positive_recall": "2/2",
+        "positive_precision": "2/8"
+      },
+      "gemini": {
+        "accuracy": 0.8729,
+        "kappa": 0.7238,
+        "positive_recall": "2/2",
+        "positive_precision": "2/3"
+      }
+    },
+    "final_distribution": {
+      "不是": 198,
+      "同目标": 79,
+      "无法判断": 12,
+      "A引发B": 2
+    }
+  },
+  "tag": "WILDCHAT_ALL",
+  "inputs": {
+    "prs": "prs.csv",
+    "pairs": "pairs.csv",
+    "adjudication": "adjudication.csv",
+    "pending": "strict",
+    "B": 1000,
+    "out": "result_wildchat_all.json",
+    "tag": "WILDCHAT_ALL"
+  }
+}

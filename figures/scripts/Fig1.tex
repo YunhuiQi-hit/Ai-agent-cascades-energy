@@ -1,0 +1,58 @@
+\documentclass[tikz,border=0pt]{standalone}
+\usepackage[scaled=0.95]{helvet}
+\renewcommand\familydefault{\sfdefault}
+\usepackage[T1]{fontenc}
+\usetikzlibrary{arrows.meta,calc}
+\definecolor{blue}{HTML}{257DE0}\definecolor{green}{HTML}{00B894}\definecolor{orange}{HTML}{F47230}
+\definecolor{gold}{HTML}{C48A00}\definecolor{grey}{HTML}{555555}\definecolor{fillg}{HTML}{EEF0F2}
+\definecolor{hi}{HTML}{E8F1FC}\definecolor{band}{HTML}{F5F5F5}\definecolor{ink}{HTML}{222222}\definecolor{muted}{HTML}{6B6B6B}
+\newcommand\fs{\fontsize{6.3}{7.6}\selectfont}
+\newcommand\fss{\fontsize{5.8}{7.0}\selectfont}
+\begin{document}
+\begin{tikzpicture}[x=1mm,y=1mm,
+  bx/.style={draw=ink,line width=0.6pt,rounded corners=1.6mm,fill=white,align=center,text=ink,font=\fs,inner sep=1pt},
+  ar/.style={-{Stealth[length=1.8mm,width=1.4mm]},line width=0.7pt,draw=grey},
+  lab/.style={font=\fss\bfseries,inner sep=1pt}]
+% canvas
+\path (0,0) rectangle (180,112);
+% bands
+\fill[band,rounded corners=2mm] (1.5,84) rectangle (178.5,110);
+\fill[band,rounded corners=2mm] (1.5,24) rectangle (178.5,82);
+\fill[band,rounded corners=2mm] (1.5,2) rectangle (178.5,22);
+\node[anchor=west,font=\fontsize{7.3}{8}\selectfont\bfseries] at (4,107) {1\quad Data and measurement};
+\node[anchor=west,font=\fontsize{7.3}{8}\selectfont\bfseries] at (4,79) {2\quad Model};
+\node[anchor=west,font=\fontsize{7.3}{8}\selectfont\bfseries] at (4,19) {3\quad Findings};
+% helper: box by corner coordinates
+% row 1
+\node[bx,draw=gold,line width=0.9pt,minimum width=30mm,minimum height=14mm,text width=28mm] (iea) at (19,94) {IEA estimate of\\AI electricity growth\\in 2025};
+\node[bx,draw=blue,line width=0.9pt,minimum width=30mm,minimum height=14mm,text width=28mm] (wc) at (63.5,94) {Public chat logs\\(WildChat)};
+\node[bx,draw=orange,line width=0.9pt,minimum width=35mm,minimum height=14mm,text width=34mm,font=\fss] (aidev) at (98.5,94) {Coding-agent pull requests\\(AIDev); pairs labelled by\\three models, adjudicated,\\checked by a blind human};
+\node[bx,draw=green,line width=0.9pt,minimum width=56mm,minimum height=14mm,text width=50mm] (wt) at (148,94) {Machine-triggered rounds\\within agent pull requests};
+% row 2 (centre y = 65.5)
+\node[bx,fill=fillg,minimum width=30mm,minimum height=15mm,text width=28mm] (td) at (19,65.5) {Task demand\\adoption $\times$ usage\\intensity};
+\node[bx,minimum width=28mm,minimum height=15mm,text width=27mm] (modes) at (54,65.5) {Tasks by mode\\assistive, automated,\\agentic};
+\node[bx,draw=orange,line width=0.9pt,minimum width=30mm,minimum height=15mm,text width=28mm] (casc) at (89,65.5) {Cascades\\tasks $\times$ 1/(1 $-$ \textit{n})};
+\node[bx,minimum width=28mm,minimum height=15mm,text width=27mm] (ept) at (124,65.5) {Energy per task\\$\times$ efficiency gains\\$\times$ overhead};
+\node[bx,draw=blue,fill=hi,line width=0.9pt,minimum width=32mm,minimum height=15mm,text width=30mm] (eai) at (160,65.5) {AI electricity\\inference + training};
+\foreach \a/\b in {td/modes,modes/casc,casc/ept,ept/eai} \draw[ar] (\a.east) -- (\b.west);
+% vertical feeds
+\draw[ar,draw=gold] (iea.south) -- (td.north) node[midway,right,lab,text=gold]{calibration};
+\draw[ar,draw=blue] (77,87) -- (77,73) node[midway,left,lab,text=blue]{\textit{n}\textsubscript{assist}, \textit{n}\textsubscript{auto}};
+\draw[ar,draw=orange] (98,87) -- (98,73) node[midway,right,lab,text=orange]{\textit{n}\textsubscript{agent}};
+\draw[ar,draw=green] (130,87) -- (130,73) node[midway,right,lab,text=green,align=left]{inside task cost\\(no extra multiplier)};
+% row 3
+\node[anchor=west,font=\fontsize{6.4}{7.5}\selectfont\bfseries,text=muted] at (54,52.5) {Conditional extension: economy-wide response (10 regions $\times$ 20 sectors)};
+\node[bx,fill=fillg,minimum width=30mm,minimum height=20mm,text width=28mm] (ad) at (19,37) {AI adoption\\by sector\\and region};
+\draw[ar] (ad.north) -- (td.south) node[midway,left,lab,text=grey]{adoption};
+\node[bx,draw=blue,line width=0.9pt,minimum width=34mm,minimum height=5.5mm,text width=33mm] (k) at (71,43) {Efficiency saving $\kappa$};
+\node[bx,draw=orange,line width=0.9pt,minimum width=34mm,minimum height=5.5mm,text width=33mm] (r) at (71,37) {Price rebound};
+\node[bx,draw=green,line width=0.9pt,minimum width=34mm,minimum height=5.5mm,text width=33mm] (s) at (71,31) {Physical spillovers (S4)};
+\node[bx,draw=blue,fill=hi,line width=0.9pt,minimum width=32mm,minimum height=20mm,text width=30mm] (de) at (160,37) {Economy-wide\\delivered-energy\\change $\Delta$\textit{E}};
+\foreach \n in {k,r,s} {\draw[ar] (ad.east |- \n.west) -- (\n.west); \draw[ar] (\n.east) -- (de.west |- \n.east);}
+\draw[ar] (eai.south) -- (de.north);
+% findings
+\node[bx,draw=orange,line width=0.9pt,minimum width=54mm,minimum height=12mm,text width=52mm,font=\fss] at (30,9.5) {Cross-task cascades are weak; task cost and\\the number of agent tasks drive demand\\(Figs. 2, 3)};
+\node[bx,draw=gold,line width=0.9pt,minimum width=54mm,minimum height=12mm,text width=52mm,font=\fss] at (90,9.5) {Exceeding the IEA projection depends on\\the 2024 baseline, its calibration rule\\and the efficiency rate (Fig. 4)};
+\node[bx,draw=blue,line width=0.9pt,minimum width=54mm,minimum height=12mm,text width=52mm,font=\fss] at (150,9.5) {Conditional: sign of $\Delta$\textit{E} set by a\\break-even saving, moved by pass-through\\and energy boundary (Figs. 5, 6)};
+\end{tikzpicture}
+\end{document}
