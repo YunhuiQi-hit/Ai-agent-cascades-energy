@@ -81,4 +81,4 @@ Code: MIT. Derived data: CC BY 4.0. Third-party data remain under their own lice
 
 ## Citation
 
-See `CITATION.cff`. Zenodo archive: https://doi.org/10.5281/zenodo.25479373.
+See `CITATION.cff`. Zenodo archive (concept DOI, resolves to the latest release): https://doi.org/10.5281/zenodo.25479372. The paper uses release v1.1.0.
