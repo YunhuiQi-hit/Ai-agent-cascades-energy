@@ -14,6 +14,7 @@ Code and derived data for the article *Weak cross-task cascades among coding age
 | `data/labels/` | Final labels for the 2,145 sampled AIDev pull-request pairs from the three model annotators (`pairs_grok.csv`) and the author's adjudication file |
 | `data/recall/` | Recall-sample results and new links by stratum |
 | `data/wildchat/` | WildChat pair labels and estimates (hashed user and conversation identifiers only) |
+| `data/I_t_test/` | Public token-volume panel used for the usage-intensity checks (`panel_used.csv`, with source URLs) |
 | `figures/scripts/` | Figure scripts, including the TikZ source of Fig. 1 |
 
 ## Third-party data (not included)

@@ -1,0 +1,10 @@
+source,metric,t0,v0,t1,v1,unit,months,url,note
+Google,monthly tokens all products+APIs,2024-05,9.7e12,2025-05,4.8e14,tokens/month,12,https://blog.google/innovation-and-ai/technology/ai/io-2025-keynote/,"start month 2024-04 or 05 (conflict); 480T is 'over'"
+Google,monthly tokens all surfaces,2025-05,4.8e14,2026-05,3.2e15,tokens/month,12,https://blog.google/innovation-and-ai/sundar-pichai-io-2026/,"'over 3.2 quadrillion'"
+Google,first-party model API tokens/min,2025-10,7e9,2026-10,3.2e10,tokens/min,12,https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q3-2026/,"'nearly 32B'; API only"
+OpenAI,API tokens/min,2025-10,6e9,2026-03,1.5e10,tokens/min,5,https://openai.com/index/accelerating-the-next-phase-ai/,"5 months only; annualized"
+ByteDance Doubao,daily tokens,2024-09,1.3e12,2025-09,3.0e13,tokens/day,12,https://finance.sina.com.cn/wm/2025-12-02/doc-infzkftn2407162.shtml,"2025-09 value secondhand"
+ByteDance Doubao,daily tokens,2024-12,4.0e12,2025-12,5.0e13,tokens/day,12,https://pdf.dfcfw.com/pdf/H3_AP202512221805644412_1.pdf,"secondhand; 50T+ (63T in another source)"
+ByteDance Doubao,daily tokens,2025-05,1.64e13,2026-06,1.8e14,tokens/day,13,https://www.stcn.com/article/detail/3973835.html,"secondhand"
+OpenRouter,annual tokens,2024-12..2025-11,1.27e14,2025-12..2026-11,3.1e15,tokens/year,12,https://openrouter.ai/state-of-ai/2026,"developer/API platform; 79% agentic keys in 2026-11"
+OpenRouter,annual requests,2024-12..2025-11,3.01e10,2025-12..2026-11,2.09e11,requests/year,12,https://openrouter.ai/state-of-ai/2026,""
